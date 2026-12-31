@@ -1,5 +1,0 @@
-CREATE DATABASE IF NOT EXISTS jda57_dwz;
-
-USE jda57_dwz;
-
-
